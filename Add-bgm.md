@@ -1,0 +1,1 @@
+.Setvar BGM_DB:https://gist.githubusercontent.com/Ammuponnu2/5e3cb3ee2cdfd753bb2b6c471b210762/raw/7f5b71b7d153fc0147e99c2591cfbe98de86e3a5/BGM_DATABASE.json
