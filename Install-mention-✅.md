@@ -1,0 +1,1 @@
+.install https://gist.githubusercontent.com/starlordv6/30bb6985eaa4cb5ebe275cc69fd286dc/raw
