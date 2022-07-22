@@ -1,0 +1,1 @@
+welcome {pp} Hey {mention} Welcome to {ꪶ 𝑆𝛯𝛮𝛲𝛥𝛪  𝑊𝛥𝑅𝑅𝛪𝛩𝑅𝑆 𝛩𝐹𝐶 ꫂ} & {group-desc} & {count}/257 members Joined in this group & Do you love me? #button\𝗬𝗘𝗦 ✅# #button\𝗡𝗢𝗣𝗘 ‼# #button\How r u?# #cbutton\Contact owner# #num+91+++++++++# #ubutton\Whatsapp##footer\Server status: OK##url\https://wa.me/91++++++++?text=Lub+U+Vro+😻#
