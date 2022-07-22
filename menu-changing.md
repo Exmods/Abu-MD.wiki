@@ -1,0 +1,1 @@
+setvar BOT_INFO:𝛯𝛸 𝛭𝛩𝐷𝛧 𝛲𝑈𝐵𝐿𝛪𝐶 𝐵𝛩𝑇;𝛯𝛸 𝛭𝛩𝐷𝛧;91××××××××;https://i.imgur.com/bxqD4MQ.jpeg; https://chat.whatsapp.com/ENfuSo6qqcUD1MYdjs2Q4w
